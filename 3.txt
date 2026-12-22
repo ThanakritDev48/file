@@ -1,2 +1,1 @@
-﻿The HIGH PRIESTESS
-วันนี้ระวังเรื่องอารมณ์ของคุณให้ดี อย่าอ่อนไหวจนเกินไป 
+[3] Priestess Guard | Grade: 1 | Power: 7000 | Shield: 10000 | Trigger: HEAL | Effect: Ride/Call: DMG >= 3 ล้าง 1
