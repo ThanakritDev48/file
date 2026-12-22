@@ -1,2 +1,2 @@
 ﻿THE FOOL
-[1] Fool Scout | Grade: 0 | Power: 5000 | Shield: 10000 | Trigger: DRAW | Effect: Call/Ride: จั่ว 1 ใบ
+[1] Fool Scout | Grade: 0 | Power: 7000 | Shield: 10000 | Trigger: DRAW | Effect: Call/Ride: จั่ว 1 ใบ
