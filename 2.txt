@@ -1,2 +1,1 @@
-﻿THE MAGICIAN
-วันนี้จะเป็นการเริ่มต้นของสิ่งใหม่ๆในชีวิต พรสวรรค์ที่เรียนรู้มาจะเอามาใช้ได้เป็นอย่างดี
+﻿[2] Magician Mage | Grade: 1 | Power: 8000 | Shield: 5000 | Trigger: NONE | Effect: Battle: มี RC อื่น +2k
